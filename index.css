@@ -8,3 +8,18 @@ canvas{
     width:100%;
     border:1px solid red
 }
+
+.panel{
+    position: absolute;
+    z-index: 10000;
+    right: 20px;
+    top:20px;
+}
+
+.panel h3{
+    text-align: center;
+}
+
+.panel span{
+    display: block;
+}

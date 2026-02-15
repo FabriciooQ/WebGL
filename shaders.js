@@ -92,7 +92,7 @@ export const vertexShader31= `
  
         // convert from 0->1 to 0->2
         vec2 zeroToTwo = zeroToOne * 2.0;
- 
+            
         // convert from 0->2 to -1->+1 (clip space)
         vec2 clipSpace = zeroToTwo - 1.0;
  
@@ -104,7 +104,7 @@ export const vertexShader31= `
 
 
 export const fragShader3 = `
-    precision mediump float;
+    precision highp float;
     
     varying vec4 v_color;
     
